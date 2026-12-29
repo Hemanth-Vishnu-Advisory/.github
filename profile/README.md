@@ -1,25 +1,27 @@
 # Hemanth Vishnu Advisory
 
+**A Higher Standard for AI in Business.**
 
-**Security advice carried through.**
+We advise founders and business leaders on how to use AI responsibly, protect sensitive information and earn the trust of their customers.
 
+### Areas of Expertise
 
-Workplace technology, security and governance services, delivered personally by Hemanth Vishnu Akula for businesses and nonprofits internationally.
+- AI Security and Governance
+- Microsoft 365 and Google Workspace Security
+- Cyber Essentials and Cyber Essentials Plus Readiness
+- Customer Assurance
 
+### Engagements
 
-The three main services are:
+**AI Security & Governance Review**  
+An independent assessment of an organisation's approach to AI and security, with a prioritised 90-day plan.
 
+**Virtual Technical Director**  
+Ongoing technical leadership across AI, security and customer assurance.
 
-- **Microsoft 365 and Google Workspace:** administration, configuration, platform security and agreed implementation, including SharePoint, Teams and connected cloud and AI services.
-- **UK Cyber Essentials and CE+ readiness:** scope, gap review, agreed remediation and assessment preparation. Independent certification remains separate.
-- **Customer security assurance:** accurate questionnaire responses and organised supporting evidence, with gaps identified for review.
+**Technical Sessions**  
+Focused assistance with specific technical requirements and agreed implementation.
 
+[Hemanth Vishnu Akula](https://github.com/okamigenshin), our Founder and Technical Director, personally leads every engagement.
 
-Each engagement has an agreed scope, practical delivery and a clear handover. Services are delivered remotely, with any onsite or local specialist support agreed separately.
-
-
-Hemanth Vishnu Advisory also operates the [Authex Labs](https://authexlabs.com/) software brand.
-
-
-[Main website](https://hemanthvishnu.com/) · [LinkedIn](https://www.linkedin.com/company/hemanth-vishnu-advisory/) · [Contact](mailto:hello@hemanthvishnu.com)
-
+[Website](https://hemanthvishnu.com) · [LinkedIn](https://www.linkedin.com/company/hemanth-vishnu-advisory/) · [Contact](mailto:hello@hemanthvishnu.com)
